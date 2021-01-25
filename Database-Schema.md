@@ -9,3 +9,46 @@
 | hashedPassword | string | not null |
 | createdAt | datetime | not null |
 | updated | datetime | not null|
+
+# Profile
+| column name | data type | details |
+|-------------|------------|--------|
+| id | integer | not null, primary key |
+| name | string | not null, unique |
+| bio | text | not null, unique |
+| createdAt | datetime | not null |
+| updated | datetime | not null|
+
+# Listings
+| column name | data type | details |
+|-------------|------------|--------|
+| id | integer | not null, primary key |
+| name | string | not null, unique |
+| host | int | not null, unique |
+| content | text | not null |
+| images | images | not null, unique |
+| dailyPrice | int | not null, unique |
+| city | string | not null |
+| state | string | not null |
+| zipcode | string | not null |
+| createdAt | datetime | not null |
+| updated | datetime | not null|
+
+# Messages
+| column name | data type | details |
+|-------------|------------|--------|
+| id | integer | not null, primary key |
+| toUserId | int | not null, unique |
+| fromUserId | int | not null, unique |
+| content | text | not null |
+| createdAt | datetime | not null |
+| updated | datetime | not null|
+
+# Inbox
+| column name | data type | details |
+|-------------|------------|--------|
+| id | integer | not null, primary key |
+| messageId | int | not null, unique |
+| inboxOwner | int | not null, unique |
+| createdAt | datetime | not null |
+| updated | datetime | not null|
