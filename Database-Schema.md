@@ -7,3 +7,5 @@
 | hashedPassword | string | not null |
 | createdAt | datetime | not null |
 | updated | datetime | not null|
+
+![](/Users/juancarloshernandez/desktop/rvstays.png)
