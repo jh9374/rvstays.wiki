@@ -14,8 +14,8 @@
 | column name | data type | details |
 |-------------|------------|--------|
 | id | integer | not null, primary key |
-| name | string | not null, unique |
-| bio | text | not null, unique |
+| name | string | not null |
+| bio | text | not null |
 | createdAt | datetime | not null |
 | updated | datetime | not null|
 
@@ -23,11 +23,11 @@
 | column name | data type | details |
 |-------------|------------|--------|
 | id | integer | not null, primary key |
-| name | string | not null, unique |
-| host | int | not null, unique |
+| name | string | not null |
+| host | int | not null |
 | content | text | not null |
-| images | images | not null, unique |
-| dailyPrice | int | not null, unique |
+| images | images | not null |
+| dailyPrice | int | not nul |
 | city | string | not null |
 | state | string | not null |
 | zipcode | string | not null |
@@ -38,8 +38,8 @@
 | column name | data type | details |
 |-------------|------------|--------|
 | id | integer | not null, primary key |
-| toUserId | int | not null, unique |
-| fromUserId | int | not null, unique |
+| toUserId | int | not null |
+| fromUserId | int | not null |
 | content | text | not null |
 | createdAt | datetime | not null |
 | updated | datetime | not null|
@@ -48,7 +48,7 @@
 | column name | data type | details |
 |-------------|------------|--------|
 | id | integer | not null, primary key |
-| messageId | int | not null, unique |
-| inboxOwner | int | not null, unique |
+| messageId | int | not null |
+| inboxOwner | int | not null |
 | createdAt | datetime | not null |
 | updated | datetime | not null|
