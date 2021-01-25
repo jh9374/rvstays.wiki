@@ -10,7 +10,11 @@
 | createdAt | datetime | not null |
 | updated | datetime | not null|
 
-# Profile
+- Users hasMany Listings association
+- Users has one-to-one Profiles association
+- Users has one-to-one Inboxs association
+
+# Profiles
 | column name | data type | details |
 |-------------|------------|--------|
 | id | integer | not null, primary key |
@@ -19,6 +23,9 @@
 | createdAt | datetime | not null |
 | updated | datetime | not null|
 
+- Profiles has one-to-one Users assocation
+- Profiles hasMany Messages assocation
+
 # Listings
 | column name | data type | details |
 |-------------|------------|--------|
@@ -26,13 +33,15 @@
 | name | string | not null |
 | host | int | not null |
 | content | text | not null |
-| images | images | not null |
+| imageUrl | url | not null |
 | dailyPrice | int | not nul |
 | city | string | not null |
 | state | string | not null |
 | zipcode | string | not null |
 | createdAt | datetime | not null |
 | updated | datetime | not null|
+
+- Listings belongsTo Users assocation
 
 # Messages
 | column name | data type | details |
@@ -44,6 +53,9 @@
 | createdAt | datetime | not null |
 | updated | datetime | not null|
 
+- Messages belongsTo Profiles association
+- Messages belongsTo Inboxes association
+
 # Inbox
 | column name | data type | details |
 |-------------|------------|--------|
@@ -52,3 +64,6 @@
 | inboxOwner | int | not null |
 | createdAt | datetime | not null |
 | updated | datetime | not null|
+
+- Inbox hasMany Messages association
+- Inbox has one-to-one Users association
