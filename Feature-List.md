@@ -1,13 +1,15 @@
 ***Hosted on Heroku***
 * Project is hosted on a live link
 
-***Core Functionality***
+***Basic Functionality***
 * Users can sign up, sign in, log out
-* Users cannot use certain features without logging in 
-* Users can view RV Spots by location & availability
-* Users can search for RV Spots with Google Maps
-* Users can send Bookings Request to Owners
+* Users cannot use certain features without logging in
 
+***Core Functionality***
+* Users can view RV Listings by location & availability
+* Users can search for RV Listings with Google Maps
+* Users can send Bookings Request to Owners
+* Users can leave Reviews after their stay
 
 ***
 
